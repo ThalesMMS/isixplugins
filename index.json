@@ -1,4 +1,30 @@
 {
   "format": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "bundle": "AnySeg.isixplugin",
+      "identifier": "com.thalesmms.isix.anyseg",
+      "architectures": [
+        "arm64"
+      ],
+      "version": "1.0.0",
+      "name": "AnySeg",
+      "author": "Thales Matheus M Santos",
+      "summary": {
+        "en": "Create an editable ROI with a click on one grayscale slice. MedSAM2 on Apple silicon. Research and education only. Downloads 156 MB on first use.",
+        "pt": "Crie uma ROI editável com um clique em um corte em tons de cinza. MedSAM2 em Apple Silicon. Uso exclusivo em pesquisa e educação. Baixa 156 MB no primeiro uso."
+      },
+      "license": "LGPL-3.0-only",
+      "source": {
+        "url": "https://github.com/ThalesMMS/IsiX-AnySeg-Plugin",
+        "revision": "2dd937103fe5b7bc9f6f43c24844f031b1b50190"
+      },
+      "minimumIsiXVersion": "6.1.6",
+      "download": {
+        "url": "https://github.com/ThalesMMS/IsiX-AnySeg-Plugin/releases/download/v1.0.0/AnySeg-1.0.0-arm64.zip",
+        "size": 9645551,
+        "sha256": "9361c366654e68339d748e97032aa51dfaed96e459d8d80d4c30764d15c60f1c"
+      }
+    }
+  ]
 }

@@ -2,7 +2,7 @@
 
 [Português](#catálogo-de-plugins-do-isix)
 
-The GitHub edition of IsiX reads [index.json](index.json). Each identifier has one current release. The initial catalog is empty. The App Store edition does not use this catalog.
+The GitHub edition of IsiX reads [index.json](index.json). Each identifier has one current release. The App Store edition does not use this catalog.
 
 ## Submit or update a plugin
 
@@ -20,7 +20,7 @@ The verifier checks HTTPS, byte count, SHA-256, bundle identity and version, arc
 
 # Catálogo de plugins do IsiX
 
-A edição do IsiX distribuída pelo GitHub lê [index.json](index.json). Há uma versão atual por identificador. O catálogo inicial está vazio. A edição da App Store não consulta este catálogo.
+A edição do IsiX distribuída pelo GitHub lê [index.json](index.json). Há uma versão atual por identificador. A edição da App Store não consulta este catálogo.
 
 ## Propor ou atualizar um plugin
 
