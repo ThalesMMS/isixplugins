@@ -25,6 +25,32 @@
         "size": 9713426,
         "sha256": "10b2ef48a89769101707e624738b77025a8064d8a5ee5bc6590a6a2a9b6a5b83"
       }
+    },
+    {
+      "bundle": "IsiXBackup.isixplugin",
+      "identifier": "com.thalesmms.isix.backup",
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "version": "2.1.0",
+      "name": "IsiX Backup",
+      "author": "Thales Matheus Mendonça Santos",
+      "summary": {
+        "en": "Back up DICOM studies to an IsiX destination. Schedule full, incremental or differential runs, check local SHA-256 hashes and export reports.",
+        "pt": "Envie estudos DICOM a um destino do IsiX. Agende backups completos, incrementais ou diferenciais, confira hashes SHA-256 locais e exporte relatórios."
+      },
+      "license": "LGPL-3.0-only",
+      "source": {
+        "url": "https://github.com/ThalesMMS/IsiX-Backup-Plugin",
+        "revision": "3793492e5c41251e12895d40dd6d69a0801c5426"
+      },
+      "minimumIsiXVersion": "6.0.0",
+      "download": {
+        "url": "https://github.com/ThalesMMS/IsiX-Backup-Plugin/releases/download/v2.1.0/IsiXBackup-2.1.0.zip",
+        "size": 635022,
+        "sha256": "0ebab23c32dba21c1ec34a8e798b5079e411bba40d60c0eb48be099ee69147c0"
+      }
     }
   ]
 }
