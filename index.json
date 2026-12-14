@@ -27,6 +27,32 @@
       }
     },
     {
+      "bundle": "dcmtag2table-IsiX-Plugin.isixplugin",
+      "identifier": "io.github.thalesmms.dcmtag2table",
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "version": "0.4.0",
+      "name": "dcmtag2table-IsiX-Plugin",
+      "author": "Thales Matheus Mendonça Santos",
+      "summary": {
+        "en": "Export DICOM metadata to CSV with one row per series. Choose columns and export selected studies, series or the entire database. Includes Deflated DICOM support.",
+        "pt": "Exporte metadados DICOM para CSV com uma linha por série. Escolha as colunas e exporte estudos, séries ou todo o banco de dados. Inclui suporte a DICOM Deflated."
+      },
+      "license": "LGPL-3.0-only",
+      "source": {
+        "url": "https://github.com/ThalesMMS/dcmtag2table-IsiX-Plugin",
+        "revision": "749e1c6a9ae255ab6d24992afc8f53bab28ce77d"
+      },
+      "minimumIsiXVersion": "6.0.0",
+      "download": {
+        "url": "https://github.com/ThalesMMS/dcmtag2table-IsiX-Plugin/releases/download/v0.4.0/dcmtag2table-IsiX-Plugin-0.4.0.zip",
+        "size": 259443,
+        "sha256": "d29e7983039e3400400918b612c2994012d7145b522f7dbd7949d3ac31356d7a"
+      }
+    },
+    {
       "bundle": "IsiXBackup.isixplugin",
       "identifier": "com.thalesmms.isix.backup",
       "architectures": [
