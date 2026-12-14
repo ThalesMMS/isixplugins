@@ -77,6 +77,32 @@
         "size": 635022,
         "sha256": "0ebab23c32dba21c1ec34a8e798b5079e411bba40d60c0eb48be099ee69147c0"
       }
+    },
+    {
+      "bundle": "Python-Runner-IsiX-Plugin.isixplugin",
+      "identifier": "com.thalesmms.isix.pythonrunner",
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "version": "2.1.0",
+      "name": "Python-Runner-IsiX-Plugin",
+      "author": "Thales Matheus Mendonça Santos",
+      "summary": {
+        "en": "Run trusted Python scripts on a slice or the active phase. Read pixels, DICOM attributes and ROIs, then return a derived series and new ROIs. Requires Python 3.9+.",
+        "pt": "Execute scripts Python de confiança em um corte ou na fase ativa. Leia pixels, atributos DICOM e ROIs e devolva uma série derivada e novas ROIs. Requer Python 3.9 ou posterior."
+      },
+      "license": "LGPL-3.0-only",
+      "source": {
+        "url": "https://github.com/ThalesMMS/Python-Runner-IsiX-Plugin",
+        "revision": "dd229325ffbae2639a53a1cd32aa2ac80d186332"
+      },
+      "minimumIsiXVersion": "6.0.8",
+      "download": {
+        "url": "https://github.com/ThalesMMS/Python-Runner-IsiX-Plugin/releases/download/v2.1.0/Python-Runner-IsiX-Plugin-2.1.0.zip",
+        "size": 248446,
+        "sha256": "6323ca5aad6a90465184a46e54e6f4397bc9fae2a9f4efa11e1f6a0f47497e6b"
+      }
     }
   ]
 }
